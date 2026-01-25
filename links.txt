@@ -1,0 +1,6 @@
+Feature inspiration links:
+
+https://www.anagrammer.com/scrabble-words/
+https://github.com/kamilmielnik/scrabble-dictionaries/tree/master/english
+https://www.scrabbleplayershandbook.com
+https://github.com/quackle/quackle
